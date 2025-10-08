@@ -1,0 +1,839 @@
+[
+  {
+    "id": 2,
+    "sku": "PROD-001",
+    "name": "Organic Cotton T-Shirt",
+    "short_description": "Soft, breathable, and sustainably produced.",
+    "description": "This T-shirt is made from 100% organic cotton, offering comfort and style while reducing environmental impact.",
+    "image": "https://hemptique.com/cdn/shop/files/hemptique-hemp-crew-neck-t-shirt-black.jpg?v=1725914958&width=1500",
+    "eco_friendly": true,
+    "category": "Fashion",
+    "price": 25.99,
+    "currency": "EUR",
+    "weight": 0.25,
+    "packaging": "polybag",
+    "packaging_factors": 0.8,
+    "packaging_dimensions": {
+      "length": 30,
+      "width": 20,
+      "height": 2
+    },
+    "material_label": "Cotton",
+    "packaging_label": "Minimal",
+    "packaging_factors_label": "Standard",
+    "price_range": {
+      "maximum_price": {
+        "final_price": {
+          "value": 25.99,
+          "currency": "EUR"
+        }
+      }
+    }
+  },
+  {
+    "id": 3,
+    "sku": "PROD-002",
+    "name": "Recycled Plastic Phone Case",
+    "short_description": "Protect your phone and the planet.",
+    "description": "Durable phone case made from 100% recycled plastics. Designed to fit snugly while helping to reduce plastic waste.",
+    "image": "https://tallpinecases.com/cdn/shop/files/TallpineCases-classiccompostablephonecase-red.jpg",
+    "eco_friendly": true,
+    "category": "Electronics",
+    "price": 19.99,
+    "currency": "EUR",
+    "weight": 0.1,
+    "packaging": "box",
+    "packaging_factors": 1.0,
+    "packaging_dimensions": {
+      "length": 18,
+      "width": 10,
+      "height": 3
+    },
+    "material_label": "Plastic",
+    "packaging_label": "Standard",
+    "packaging_factors_label": "Standard",
+    "price_range": {
+      "maximum_price": {
+        "final_price": {
+          "value": 19.99,
+          "currency": "EUR"
+        }
+      }
+    }
+  },
+  {
+    "id": 4,
+    "sku": "PROD-003",
+    "name": "Leather Wallet",
+    "short_description": "Classic style in premium leather.",
+    "description": "A timeless leather wallet with multiple compartments for your essentials. Built to last, but not eco-certified.",
+    "image": "https://m.media-amazon.com/images/I/814QfQ7fn+L._AC_SY300_SX300_QL70_ML2_.jpg",
+    "eco_friendly": false,
+    "category": "Accessories",
+    "price": 79.50,
+    "currency": "EUR",
+    "weight": 0.4,
+    "packaging": "premium",
+    "packaging_factors": 1.2,
+    "packaging_dimensions": {
+      "length": 15,
+      "width": 12,
+      "height": 5
+    },
+    "material_label": "Leather",
+    "packaging_label": "Premium Box",
+    "packaging_factors_label": "Extra Protection",
+    "price_range": {
+      "maximum_price": {
+        "final_price": {
+          "value": 79.50,
+          "currency": "EUR"
+        }
+      }
+    }
+  },
+  {
+    "id": 5,
+    "sku": "PROD-004",
+    "name": "Laptop Pro 14\"",
+    "short_description": "High performance for professionals.",
+    "description": "Powerful 14-inch laptop built with premium aluminum casing. Fast, sleek, and designed for demanding workflows.",
+    "image": "https://microforce.be/cdn/shop/files/macbook-pro-14-e23-m2-pro-32gb-2tb-ssd-sl-refurbished-5-m-624266.jpg",
+    "eco_friendly": false,
+    "category": "Electronics",
+    "price": 1999.00,
+    "currency": "EUR",
+    "weight": 2.5,
+    "packaging": "box",
+    "packaging_factors": 1.5,
+    "packaging_dimensions": {
+      "length": 40,
+      "width": 30,
+      "height": 10
+    },
+    "material_label": "Aluminum",
+    "packaging_label": "Electronics Box",
+    "packaging_factors_label": "High Protection",
+    "price_range": {
+      "maximum_price": {
+        "final_price": {
+          "value": 1999.00,
+          "currency": "EUR"
+        }
+      }
+    }
+  },
+  {
+    "id": 6,
+    "sku": "PROD-005",
+    "name": "Eco-friendly Water Bottle",
+    "short_description": "Stay hydrated, reduce waste.",
+    "description": "Reusable stainless steel water bottle with double-wall insulation. Keeps drinks cold or hot while eliminating single-use plastic.",
+    "image": "https://m.media-amazon.com/images/I/61i1qrR0gnL.jpg",
+    "eco_friendly": true,
+    "category": "Home Goods",
+    "price": 29.95,
+    "currency": "EUR",
+    "weight": 0.3,
+    "packaging": "eco",
+    "packaging_factors": 0.7,
+    "packaging_dimensions": {
+      "length": 25,
+      "width": 8,
+      "height": 8
+    },
+    "material_label": "Stainless Steel",
+    "packaging_label": "Eco Pouch",
+    "packaging_factors_label": "Minimal",
+    "price_range": {
+      "maximum_price": {
+        "final_price": {
+          "value": 29.95,
+          "currency": "EUR"
+        }
+      }
+    }
+  },
+  {
+    "id": 7,
+    "sku": "PROD-006",
+    "name": "Hemp Backpack",
+    "short_description": "Durable and sustainable.",
+    "description": "A spacious backpack crafted from hemp fiber. Strong, stylish, and made with minimal impact on the environment.",
+    "image": "https://m.media-amazon.com/images/I/81PurG11jbL._AC_SY300_SX300_QL70_FMwebp_.jpg",
+    "eco_friendly": true,
+    "category": "Accessories",
+    "price": 89.99,
+    "currency": "EUR",
+    "weight": 0.8,
+    "packaging": "polybag",
+    "packaging_factors": 0.9,
+    "packaging_dimensions": {
+      "length": 45,
+      "width": 35,
+      "height": 15
+    },
+    "material_label": "Hemp",
+    "packaging_label": "Minimal",
+    "packaging_factors_label": "Standard",
+    "price_range": {
+      "maximum_price": {
+        "final_price": {
+          "value": 89.99,
+          "currency": "EUR"
+        }
+      }
+    }
+  },
+  {
+    "id": 8,
+    "sku": "PROD-007",
+    "name": "Bamboo Toothbrush Set (4-pack)",
+    "short_description": "Eco-friendly oral care.",
+    "description": "A set of 4 bamboo toothbrushes with biodegradable handles. A sustainable alternative to plastic toothbrushes.",
+    "image": "https://green-goose-projects.myshopify.com/cdn/shop/files/4m.png",
+    "eco_friendly": true,
+    "category": "Health & Beauty",
+    "price": 12.99,
+    "currency": "EUR",
+    "weight": 0.15,
+    "packaging": "eco",
+    "packaging_factors": 0.6,
+    "packaging_dimensions": {
+      "length": 20,
+      "width": 10,
+      "height": 3
+    },
+    "material_label": "Bamboo",
+    "packaging_label": "Recycled Box",
+    "packaging_factors_label": "Minimal",
+    "price_range": {
+      "maximum_price": {
+        "final_price": {
+          "value": 12.99,
+          "currency": "EUR"
+        }
+      }
+    }
+  },
+  {
+    "id": 9,
+    "sku": "PROD-008",
+    "name": "Reusable Coffee Cup",
+    "short_description": "Sip sustainably on the go.",
+    "description": "A glass coffee cup with silicone sleeve and lid. Reuse daily to reduce disposable cup waste.",
+    "image": "https://forearthbyus.com/cdn/shop/products/DustyRose.png?v=1673742752",
+    "eco_friendly": true,
+    "category": "Home Goods",
+    "price": 22.50,
+    "currency": "EUR",
+    "weight": 0.2,
+    "packaging": "box",
+    "packaging_factors": 0.8,
+    "packaging_dimensions": {
+      "length": 15,
+      "width": 10,
+      "height": 10
+    },
+    "material_label": "Glass",
+    "packaging_label": "Standard",
+    "packaging_factors_label": "Standard",
+    "price_range": {
+      "maximum_price": {
+        "final_price": {
+          "value": 22.50,
+          "currency": "EUR"
+        }
+      }
+    }
+  },
+  {
+    "id": 10,
+    "sku": "PROD-009",
+    "name": "Solar-Powered Charger",
+    "short_description": "Charge anywhere with sunlight.",
+    "description": "Portable solar-powered charger compatible with most devices. Perfect for outdoor adventures and reducing grid dependency.",
+    "image": "https://toughtested.com/cdn/shop/files/TT-PBW-SW24HERO.jpg?v=1736974139&width=2048",
+    "eco_friendly": true,
+    "category": "Electronics",
+    "price": 45.00,
+    "currency": "EUR",
+    "weight": 0.6,
+    "packaging": "box",
+    "packaging_factors": 1.1,
+    "packaging_dimensions": {
+      "length": 25,
+      "width": 15,
+      "height": 5
+    },
+    "material_label": "Plastic",
+    "packaging_label": "Electronics Box",
+    "packaging_factors_label": "Extra Protection",
+    "price_range": {
+      "maximum_price": {
+        "final_price": {
+          "value": 45.00,
+          "currency": "EUR"
+        }
+      }
+    }
+  },
+  {
+    "id": 11,
+    "sku": "PROD-010",
+    "name": "Cork Yoga Mat",
+    "short_description": "Eco-friendly yoga essential.",
+    "description": "Non-slip yoga mat made of sustainable cork. Lightweight, durable, and naturally antimicrobial.",
+    "image": "https://www.yogamatters.com/cdn/shop/files/Yoga-Mats---March-202307204-web.jpg?v=1683808352",
+    "eco_friendly": true,
+    "category": "Sports & Outdoors",
+    "price": 65.00,
+    "currency": "EUR",
+    "weight": 1.2,
+    "packaging": "none",
+    "packaging_factors": 0.5,
+    "packaging_dimensions": {
+      "length": 65,
+      "width": 15,
+      "height": 15
+    },
+    "material_label": "Cork",
+    "packaging_label": "None",
+    "packaging_factors_label": "Minimal",
+    "price_range": {
+      "maximum_price": {
+        "final_price": {
+          "value": 65.00,
+          "currency": "EUR"
+        }
+      }
+    }
+  },
+  {
+    "id": 12,
+    "sku": "PROD-011",
+    "name": "Recycled Paper Notebook",
+    "short_description": "Sustainable note-taking.",
+    "description": "Eco-friendly notebook crafted from 100% recycled paper. Perfect for school, office, or personal journaling.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT6mslFjwHHi-nJVL4ESVzZhzXR_Hhn2uFCg&s",
+    "eco_friendly": true,
+    "category": "Office Supplies",
+    "price": 9.99,
+    "currency": "EUR",
+    "weight": 0.4,
+    "packaging": "polybag",
+    "packaging_factors": 0.7,
+    "packaging_dimensions": {
+      "length": 22,
+      "width": 16,
+      "height": 2
+    },
+    "material_label": "Recycled Paper",
+    "packaging_label": "Minimal",
+    "packaging_factors_label": "Standard",
+    "price_range": {
+      "maximum_price": {
+        "final_price": {
+          "value": 9.99,
+          "currency": "EUR"
+        }
+      }
+    }
+  },
+  {
+    "id": 13,
+    "sku": "PROD-012",
+    "name": "Beeswax Food Wraps (3-pack)",
+    "short_description": "Reusable food storage.",
+    "description": "Sustainable alternative to plastic wrap. These beeswax wraps keep food fresh while reducing plastic waste.",
+    "image": "https://www.beeswrap.com/cdn/shop/products/HC_feature_1400x.jpg?v=1748607352",
+    "eco_friendly": true,
+    "category": "Home Goods",
+    "price": 18.00,
+    "currency": "EUR",
+    "weight": 0.1,
+    "packaging": "eco",
+    "packaging_factors": 0.6,
+    "packaging_dimensions": {
+      "length": 18,
+      "width": 18,
+      "height": 1
+    },
+    "material_label": "Beeswax",
+    "packaging_label": "Recycled Envelope",
+    "packaging_factors_label": "Minimal",
+    "price_range": {
+      "maximum_price": {
+        "final_price": {
+          "value": 18.00,
+          "currency": "EUR"
+        }
+      }
+    }
+  },
+  {
+    "id": 14,
+    "sku": "PROD-013",
+    "name": "LED Lightbulbs (4-pack)",
+    "short_description": "Energy-saving lightbulbs.",
+    "description": "Set of 4 long-lasting LED bulbs. Save energy, lower bills, and enjoy bright warm light.",
+    "image": "https://m.media-amazon.com/images/I/61m8WUYVImL.jpg",
+    "eco_friendly": true,
+    "category": "Home Goods",
+    "price": 25.00,
+    "currency": "EUR",
+    "weight": 0.3,
+    "packaging": "box",
+    "packaging_factors": 1.0,
+    "packaging_dimensions": {
+      "length": 15,
+      "width": 15,
+      "height": 8
+    },
+    "material_label": "Glass",
+    "packaging_label": "Standard",
+    "packaging_factors_label": "Standard",
+    "price_range": {
+      "maximum_price": {
+        "final_price": {
+          "value": 25.00,
+          "currency": "EUR"
+        }
+      }
+    }
+  },
+  {
+    "id": 15,
+    "sku": "PROD-014",
+    "name": "Fast-Fashion Polyester T-Shirt",
+    "short_description": "Affordable and casual.",
+    "description": "Lightweight polyester T-shirt. Inexpensive but not sustainable — a traditional fast-fashion option.",
+    "image": "https://cdn.simianprint.nl/reclameland/productafbeeldingen/752x752_t-shirt.webp",
+    "eco_friendly": false,
+    "category": "Fashion",
+    "price": 9.99,
+    "currency": "EUR",
+    "weight": 0.2,
+    "packaging": "polybag",
+    "packaging_factors": 0.8,
+    "packaging_dimensions": {
+      "length": 30,
+      "width": 20,
+      "height": 1
+    },
+    "material_label": "Polyester",
+    "packaging_label": "Minimal",
+    "packaging_factors_label": "Standard",
+    "price_range": {
+      "maximum_price": {
+        "final_price": {
+          "value": 9.99,
+          "currency": "EUR"
+        }
+      }
+    }
+  },
+  {
+    "id": 16,
+    "sku": "PROD-015",
+    "name": "Plastic Water Bottles (24-pack)",
+    "short_description": "Convenience at scale.",
+    "description": "A pack of 24 single-use plastic water bottles. Easy for events but harmful to the environment.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQybev8eQoNyc2DqXIEntXTJHn0S5QhMYn8hQ&s",
+    "eco_friendly": false,
+    "category": "Groceries",
+    "price": 8.99,
+    "currency": "EUR",
+    "weight": 12.5,
+    "packaging": "polybag",
+    "packaging_factors": 1.3,
+    "packaging_dimensions": {
+      "length": 40,
+      "width": 30,
+      "height": 25
+    },
+    "material_label": "Plastic",
+    "packaging_label": "Bulk Wrap",
+    "packaging_factors_label": "Standard",
+    "price_range": {
+      "maximum_price": {
+        "final_price": {
+          "value": 8.99,
+          "currency": "EUR"
+        }
+      }
+    }
+  },
+  {
+    "id": 17,
+    "sku": "PROD-016",
+    "name": "Disposable Razors (10-pack)",
+    "short_description": "Budget shaving solution.",
+    "description": "Pack of 10 plastic disposable razors. Convenient but not eco-friendly.",
+    "image": "https://m.media-amazon.com/images/I/81uWGtxcstL._UF1000,1000_QL80_.jpg",
+    "eco_friendly": false,
+    "category": "Health & Beauty",
+    "price": 11.50,
+    "currency": "EUR",
+    "weight": 0.15,
+    "packaging": "box",
+    "packaging_factors": 1.0,
+    "packaging_dimensions": {
+      "length": 20,
+      "width": 10,
+      "height": 4
+    },
+    "material_label": "Plastic",
+    "packaging_label": "Standard",
+    "packaging_factors_label": "Standard",
+    "price_range": {
+      "maximum_price": {
+        "final_price": {
+          "value": 11.50,
+          "currency": "EUR"
+        }
+      }
+    }
+  },
+  {
+    "id": 18,
+    "sku": "PROD-017",
+    "name": "Single-Use Coffee Pods (50-count)",
+    "short_description": "Convenient coffee pods.",
+    "description": "Box of 50 single-use coffee pods. Quick and easy, but generates significant waste.",
+    "image": "https://supplyleader.com/preview_files/1909502.jpg",
+    "eco_friendly": false,
+    "category": "Groceries",
+    "price": 35.00,
+    "currency": "EUR",
+    "weight": 0.9,
+    "packaging": "box",
+    "packaging_factors": 1.1,
+    "packaging_dimensions": {
+      "length": 30,
+      "width": 20,
+      "height": 15
+    },
+    "material_label": "Plastic",
+    "packaging_label": "Standard",
+    "packaging_factors_label": "Standard",
+    "price_range": {
+      "maximum_price": {
+        "final_price": {
+          "value": 35.00,
+          "currency": "EUR"
+        }
+      }
+    }
+  },
+  {
+    "id": 19,
+    "sku": "PROD-018",
+    "name": "Incandescent Lightbulb",
+    "short_description": "Traditional lighting.",
+    "description": "Standard incandescent bulb. Cheap upfront, but inefficient and short-lived compared to LEDs.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gluehlampe_01_KMJ.jpg/250px-Gluehlampe_01_KMJ.jpg",
+    "eco_friendly": false,
+    "category": "Home Goods",
+    "price": 2.99,
+    "currency": "EUR",
+    "weight": 0.08,
+    "packaging": "box",
+    "packaging_factors": 1.0,
+    "packaging_dimensions": {
+      "length": 12,
+      "width": 7,
+      "height": 7
+    },
+    "material_label": "Glass",
+    "packaging_label": "Standard",
+    "packaging_factors_label": "Standard",
+    "price_range": {
+      "maximum_price": {
+        "final_price": {
+          "value": 2.99,
+          "currency": "EUR"
+        }
+      }
+    }
+  },
+  {
+    "id": 20,
+    "sku": "PROD-019",
+    "name": "PVC Yoga Mat",
+    "short_description": "Budget-friendly yoga mat.",
+    "description": "Durable PVC yoga mat. Functional but less sustainable compared to natural cork alternatives.",
+    "image": "https://m.media-amazon.com/images/I/81QBbQJBzHL.jpg",
+    "eco_friendly": false,
+    "category": "Sports & Outdoors",
+    "price": 25.00,
+    "currency": "EUR",
+    "weight": 1.8,
+    "packaging": "none",
+    "packaging_factors": 0.6,
+    "packaging_dimensions": {
+      "length": 65,
+      "width": 15,
+      "height": 15
+    },
+    "material_label": "PVC",
+    "packaging_label": "None",
+    "packaging_factors_label": "Minimal",
+    "price_range": {
+      "maximum_price": {
+        "final_price": {
+          "value": 25.00,
+          "currency": "EUR"
+        }
+      }
+    }
+  },
+  {
+    "id": 21,
+    "sku": "PROD-020",
+    "name": "Nylon Backpack",
+    "short_description": "Classic nylon design.",
+    "description": "Versatile backpack made from synthetic nylon. Affordable but not eco-friendly.",
+    "image": "https://xcdn.next.co.uk/common/items/default/default/itemimages/3_4Ratio/product/lge/N28298s.jpg?im=Resize,width=750",
+    "eco_friendly": false,
+    "category": "Accessories",
+    "price": 49.99,
+    "currency": "EUR",
+    "weight": 1.1,
+    "packaging": "polybag",
+    "packaging_factors": 0.9,
+    "packaging_dimensions": {
+      "length": 48,
+      "width": 38,
+      "height": 18
+    },
+    "material_label": "Nylon",
+    "packaging_label": "Minimal",
+    "packaging_factors_label": "Standard",
+    "price_range": {
+      "maximum_price": {
+        "final_price": {
+          "value": 49.99,
+          "currency": "EUR"
+        }
+      }
+    }
+  },
+  {
+    "id": 22,
+    "sku": "PROD-021",
+    "name": "Acrylic Wool-Blend Sweater",
+    "short_description": "Warm and stylish.",
+    "description": "Sweater made with acrylic and wool blend. Comfortable but not sustainably produced.",
+    "image": "https://calvinklein.scene7.com/is/image/CalvinKlein/23450401_251_main",
+    "eco_friendly": false,
+    "category": "Fashion",
+    "price": 55.00,
+    "currency": "EUR",
+    "weight": 0.7,
+    "packaging": "polybag",
+    "packaging_factors": 0.8,
+    "packaging_dimensions": {
+      "length": 35,
+      "width": 25,
+      "height": 8
+    },
+    "material_label": "Acrylic/Wool",
+    "packaging_label": "Minimal",
+    "packaging_factors_label": "Standard",
+    "price_range": {
+      "maximum_price": {
+        "final_price": {
+          "value": 55.00,
+          "currency": "EUR"
+        }
+      }
+    }
+  },
+  {
+    "id": 23,
+    "sku": "PROD-022",
+    "name": "Gold-Plated Earrings",
+    "short_description": "Elegant accessory.",
+    "description": "Delicate gold-plated earrings in a premium jewelry box. Stylish but resource-intensive to produce.",
+    "image": "https://www.or-argent.be/216037-home_default/18k-gold-plated-porto-earring.jpg",
+    "eco_friendly": false,
+    "category": "Accessories",
+    "price": 120.00,
+    "currency": "EUR",
+    "weight": 0.1,
+    "packaging": "premium",
+    "packaging_factors": 1.3,
+    "packaging_dimensions": {
+      "length": 8,
+      "width": 8,
+      "height": 5
+    },
+    "material_label": "Metal",
+    "packaging_label": "Jewelry Box",
+    "packaging_factors_label": "Extra Protection",
+    "price_range": {
+      "maximum_price": {
+        "final_price": {
+          "value": 120.00,
+          "currency": "EUR"
+        }
+      }
+    }
+  },
+  {
+    "id": 24,
+    "sku": "PROD-023",
+    "name": "Standard Printer Paper (500 sheets)",
+    "short_description": "Everyday office essential.",
+    "description": "Pack of 500 standard printer paper sheets. Affordable but not from recycled sources.",
+    "image": "https://m.media-amazon.com/images/I/6193Jg-QSyL._UF1000,1000_QL80_.jpg",
+    "eco_friendly": false,
+    "category": "Office Supplies",
+    "price": 15.00,
+    "currency": "EUR",
+    "weight": 2.2,
+    "packaging": "none",
+    "packaging_factors": 1.0,
+    "packaging_dimensions": {
+      "length": 30,
+      "width": 22,
+      "height": 5
+    },
+    "material_label": "Paper",
+    "packaging_label": "Paper Wrap",
+    "packaging_factors_label": "Standard",
+    "price_range": {
+      "maximum_price": {
+        "final_price": {
+          "value": 15.00,
+          "currency": "EUR"
+        }
+      }
+    }
+  },
+  {
+    "id": 25,
+    "sku": "PROD-024",
+    "name": "Hardwood Picture Frame",
+    "short_description": "Classic décor piece.",
+    "description": "Durable hardwood picture frame. Adds a warm touch to any room, though not sustainably sourced.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4SNcG0nF_1RMHuc65RODfgBTGNDlAa7cLLA&s",
+    "eco_friendly": false,
+    "category": "Home Goods",
+    "price": 35.00,
+    "currency": "EUR",
+    "weight": 0.9,
+    "packaging": "box",
+    "packaging_factors": 1.1,
+    "packaging_dimensions": {
+      "length": 25,
+      "width": 20,
+      "height": 4
+    },
+    "material_label": "Wood",
+    "packaging_label": "Standard",
+    "packaging_factors_label": "Extra Protection",
+    "price_range": {
+      "maximum_price": {
+        "final_price": {
+          "value": 35.00,
+          "currency": "EUR"
+        }
+      }
+    }
+  },
+  {
+    "id": 26,
+    "sku": "PROD-025",
+    "name": "Linen Summer Dress",
+    "short_description": "Lightweight and breathable.",
+    "description": "Stylish dress made from natural linen fabric. Eco-friendly and perfect for warm weather.",
+    "image": "https://amourlinen.com/cdn/shop/files/3E7A8937.jpg?v=1753450905&width=2048",
+    "eco_friendly": true,
+    "category": "Fashion",
+    "price": 110.00,
+    "currency": "EUR",
+    "weight": 0.4,
+    "packaging": "polybag",
+    "packaging_factors": 0.8,
+    "packaging_dimensions": {
+      "length": 30,
+      "width": 25,
+      "height": 4
+    },
+    "material_label": "Linen",
+    "packaging_label": "Minimal",
+    "packaging_factors_label": "Standard",
+    "price_range": {
+      "maximum_price": {
+        "final_price": {
+          "value": 110.00,
+          "currency": "EUR"
+        }
+      }
+    }
+  },
+  {
+    "id": 27,
+    "sku": "PROD-026",
+    "name": "Glass Food Storage Containers (Set of 5)",
+    "short_description": "Sustainable food storage.",
+    "description": "Set of 5 reusable glass containers with lids. Perfect for reducing single-use plastics in your kitchen.",
+    "image": "https://media.s-bol.com/q48oqw6wOJVy/wjrOZZg/550x825.jpg",
+    "eco_friendly": true,
+    "category": "Home Goods",
+    "price": 49.99,
+    "currency": "EUR",
+    "weight": 2.8,
+    "packaging": "box",
+    "packaging_factors": 1.4,
+    "packaging_dimensions": {
+      "length": 30,
+      "width": 20,
+      "height": 15
+    },
+    "material_label": "Glass",
+    "packaging_label": "Protective Box",
+    "packaging_factors_label": "High Protection",
+    "price_range": {
+      "maximum_price": {
+        "final_price": {
+          "value": 49.99,
+          "currency": "EUR"
+        }
+      }
+    }
+  },
+  {
+    "id": 28,
+    "sku": "PROD-027",
+    "name": "Natural Rubber Flip Flops",
+    "short_description": "Comfort meets sustainability.",
+    "description": "Durable and comfortable flip flops made from natural rubber. A greener alternative to synthetic sandals.",
+    "image": "https://cdn.notonthehighstreet.com/fs/32/8e/d086-a7fe-4271-a64f-e3d5bcd162ee/original_earthy-green-natural-rubber-flip-flops.jpg",
+    "eco_friendly": true,
+    "category": "Fashion",
+    "price": 35.00,
+    "currency": "EUR",
+    "weight": 0.5,
+    "packaging": "polybag",
+    "packaging_factors": 0.7,
+    "packaging_dimensions": {
+      "length": 30,
+      "width": 15,
+      "height": 8
+    },
+    "material_label": "Natural Rubber",
+    "packaging_label": "Minimal",
+    "packaging_factors_label": "Standard",
+    "price_range": {
+      "maximum_price": {
+        "final_price": {
+          "value": 35.00,
+          "currency": "EUR"
+        }
+      }
+    }
+  }
+]

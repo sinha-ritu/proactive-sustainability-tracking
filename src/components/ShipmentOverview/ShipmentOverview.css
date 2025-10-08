@@ -1,0 +1,133 @@
+/* Main Layout */
+.shipment-overview-container {
+    display: flex;
+    height: calc(100vh - 120px); /* Adjust based on header/footer height */
+    width: 100%;
+}
+
+.shipment-sidebar {
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 0 4px 0 rgba(145, 158, 171, 0.4),
+  0 16px 32px -8px rgba(145, 158, 171, 0.25);
+    width: 350px;
+    height: 100%;
+    overflow-y: auto;
+    background-color: #606060;
+    margin-right: 22px;
+}
+
+.shipment-map-container {
+    flex-grow: 1;
+    height: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 0 4px 0 rgba(145, 158, 171, 0.4),
+  0 16px 32px -8px rgba(145, 158, 171, 0.25);    
+}
+
+/* Cluster Group Styles */
+.cluster-group {
+    margin-bottom: 1.5rem;
+}
+
+/* .cluster-group h4 {
+    margin: 0 0 0.5rem 0;
+    padding-left: 0.5rem;
+    border-left: 4px solid;
+    font-size: 1.1rem;
+} */
+
+.cluster-group ul {
+    list-style: none;
+    border-radius: 5px;
+    overflow: hidden;
+    padding: 0;
+    margin: 0;
+}
+
+.cluster-group li {
+    padding: 0.75rem;
+    background-color: #F3EEE4;
+    border-bottom: 1px solid #e0e0e0;
+    margin-bottom: 0;
+    cursor: pointer;
+    transition: background-color 0.2s, box-shadow 0.2s;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cluster-group li:hover {
+    background-color: #E6FF00;
+    color: #002F29;
+}
+
+.cluster-group li.delayed {
+    border-left: 4px solid #dc3545;
+}
+
+.cluster-group li .eta {
+    font-size: 0.9rem;
+    color: #666;
+    font-weight: bold;
+}
+
+/* Map Marker and InfoWindow Styles */
+.marker {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.2s;
+}
+
+.marker:hover {
+    transform: scale(1.2);
+}
+
+.warehouse-marker {
+    width: 24px;
+    height: 24px;
+    background-color: #343a40;
+    color: white;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    box-shadow: 0 2px 7px rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.anomaly-icon {
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.info-window {
+    padding: 0.5rem;
+    max-width: 250px;
+}
+
+.info-window h4 {
+    margin: 0 0 0.5rem 0;
+    color: #007bff;
+}
+
+.info-window p {
+    margin: 0.25rem 0;
+    font-size: 0.9rem;
+}
+
+.anomaly-message {
+    color: #dc3545;
+    font-weight: bold;
+}

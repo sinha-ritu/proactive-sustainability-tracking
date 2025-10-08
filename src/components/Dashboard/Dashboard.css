@@ -1,0 +1,132 @@
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: auto auto;
+    gap: 1.5rem;
+}
+
+.dashboard-grid.two-third {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-template-rows: auto auto;
+    gap: 1.5rem;
+}
+
+.dashboard-item {
+    background-color: #606060;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 0 4px 0 rgba(145, 158, 171, 0.4),
+  0 16px 32px -8px rgba(145, 158, 171, 0.25);
+}
+
+.bottom-row .cell1 {
+    margin-right: 1rem;
+}
+
+.bottom-row .cell2 {
+    margin-left: 1rem;
+}
+
+.kpi-item p {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+.kpi-item span {
+    font-size: 0.875rem;
+    color: #999;
+}
+
+/*.chart-item {
+    grid-column: 1 / 3;
+    grid-row: 2 / 3;
+}
+
+.table-item {
+    grid-column: 3 / 5;
+    grid-row: 1 / 3;
+} */
+
+.table {
+    border-radius: 8px;
+    overflow: hidden;
+    margin-top: 20px;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table>:not(caption)>*>* {
+    background-color: #F3EEE4;
+}
+
+.table th, .table td {
+    text-align: left;
+    padding: 0.75rem;
+    border-bottom: 1px solid #e0e0e0;
+    vertical-align: middle;
+    font-size: 0.9rem;
+}
+
+.table th {
+    color: #333;
+}
+
+.table tr.anomaly {
+    background-color: #fff3cd; /* A light yellow for highlighting */
+    font-weight: bold;
+}
+
+.table tr.anomaly td:first-child {
+    border-left: 4px solid #ffc107;
+}
+
+/* Venn Diagram Styles */
+.venn-diagram-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+.venn-diagram-container svg {
+    max-width: 100%;
+    height: auto;
+}
+
+.venn-labels {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    margin-top: 1rem;
+    font-size: 0.875rem;
+    color: #555;
+}
+
+/* Footprint Bar Styles */
+.footprint-bar-container {
+    width: 100%;
+    height: 10px;
+    background-color: #fff;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.footprint-bar {
+    height: 100%;
+    background-color: #dc3545; /* Red for high impact */
+    border-radius: 5px;
+    transition: width 0.5s ease-in-out;
+}
+
+.full-width {
+    grid-column: 1 / -1; /* Span all columns */
+}
+
+.projection-increase {
+    color: #28a745;
+    font-size: 1.5rem;
+    margin-left: 0.5rem;
+}

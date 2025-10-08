@@ -1,0 +1,217 @@
+[ {
+    "id": 1,
+    "name": "Organic Cotton T-Shirt",
+    "description": "A comfortable and stylish t-shirt made from 100% organic cotton.",
+    "price": 25.99,
+    "eco_friendly": true,
+    "image": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=687&q=80"
+  },
+  {
+    "id": 2,
+    "name": "Recycled Plastic Phone Case",
+    "description": "A durable and stylish phone case made from recycled plastic.",
+    "price": 19.99,
+    "eco_friendly": true,
+    "image": "https://www.shutterstock.com/image-vector/missing-picture-page-website-design-600w-1552421075.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Leather Wallet",
+    "description": "A classic leather wallet with multiple compartments.",
+    "price": 79.50,
+    "eco_friendly": false,
+    "image": "https://www.shutterstock.com/image-vector/missing-picture-page-website-design-600w-1552421075.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Laptop Pro 14\"",
+    "description": "A powerful and lightweight laptop for professionals.",
+    "price": 1999.00,
+    "eco_friendly": false,
+    "image": "https://www.shutterstock.com/image-vector/missing-picture-page-website-design-600w-1552421075.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Eco-friendly Water Bottle",
+    "description": "A reusable water bottle made from stainless steel.",
+    "price": 29.95,
+    "eco_friendly": true,
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=687&q=80"
+  },
+  {
+    "id": 6,
+    "name": "Hemp Backpack",
+    "description": "A durable and spacious backpack made from hemp.",
+    "price": 89.99,
+    "eco_friendly": true,
+    "image": "https://www.shutterstock.com/image-vector/missing-picture-page-website-design-600w-1552421075.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Bamboo Toothbrush Set (4-pack)",
+    "description": "A set of four biodegradable toothbrushes.",
+    "price": 12.99,
+    "eco_friendly": true,
+    "image": "https://www.shutterstock.com/image-vector/missing-picture-page-website-design-600w-1552421075.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Reusable Coffee Cup",
+    "description": "A stylish and reusable coffee cup made from glass.",
+    "price": 22.50,
+    "eco_friendly": true,
+    "image": "https://www.shutterstock.com/image-vector/missing-picture-page-website-design-600w-1552421075.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Solar-Powered Charger",
+    "description": "A portable charger powered by solar energy.",
+    "price": 45.00,
+    "eco_friendly": true,
+    "image": "https://www.shutterstock.com/image-vector/missing-picture-page-website-design-600w-1552421075.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Cork Yoga Mat",
+    "description": "A non-slip and eco-friendly yoga mat made from cork.",
+    "price": 65.00,
+    "eco_friendly": true,
+    "image": "https://www.shutterstock.com/image-vector/missing-picture-page-website-design-600w-1552421075.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Recycled Paper Notebook",
+    "description": "A notebook made from 100% recycled paper.",
+    "price": 9.99,
+    "eco_friendly": true,
+    "image": "https://www.shutterstock.com/image-vector/missing-picture-page-website-design-600w-1552421075.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Beeswax Food Wraps (3-pack)",
+    "description": "A set of three reusable food wraps made from beeswax.",
+    "price": 18.00,
+    "eco_friendly": true,
+    "image": "https://www.shutterstock.com/image-vector/missing-picture-page-website-design-600w-1552421075.jpg"
+  },
+  {
+    "id": 13,
+    "name": "LED Lightbulbs (4-pack)",
+    "description": "A pack of four energy-efficient LED lightbulbs.",
+    "price": 25.00,
+    "eco_friendly": true,
+    "image": "https://www.shutterstock.com/image-vector/missing-picture-page-website-design-600w-1552421075.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Fast-Fashion Polyester T-Shirt",
+    "description": "A trendy t-shirt made from polyester.",
+    "price": 9.99,
+    "eco_friendly": false,
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80"
+  },
+  {
+    "id": 15,
+    "name": "Plastic Water Bottles (24-pack)",
+    "description": "A pack of 24 single-use plastic water bottles.",
+    "price": 8.99,
+    "eco_friendly": false,
+    "image": "https://www.shutterstock.com/image-vector/missing-picture-page-website-design-600w-1552421075.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Disposable Razors (10-pack)",
+    "description": "A pack of 10 disposable razors.",
+    "price": 11.50,
+    "eco_friendly": false,
+    "image": "https://www.shutterstock.com/image-vector/missing-picture-page-website-design-600w-1552421075.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Single-Use Coffee Pods (50-count)",
+    "description": "A box of 50 single-use coffee pods.",
+    "price": 35.00,
+    "eco_friendly": false,
+    "image": "https://www.shutterstock.com/image-vector/missing-picture-page-website-design-600w-1552421075.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Incandescent Lightbulb",
+    "description": "A traditional incandescent lightbulb.",
+    "price": 2.99,
+    "eco_friendly": false,
+    "image": "https://www.shutterstock.com/image-vector/missing-picture-page-website-design-600w-1552421075.jpg"
+  },
+  {
+    "id": 19,
+    "name": "PVC Yoga Mat",
+    "description": "A standard yoga mat made from PVC.",
+    "price": 25.00,
+    "eco_friendly": false,
+    "image": "https://www.shutterstock.com/image-vector/missing-picture-page-website-design-600w-1552421075.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Nylon Backpack",
+    "description": "A lightweight and durable backpack made from nylon.",
+    "price": 49.99,
+    "eco_friendly": false,
+    "image": "https://www.shutterstock.com/image-vector/missing-picture-page-website-design-600w-1552421075.jpg"
+  },
+  {
+    "id": 21,
+    "name": "Acrylic Wool-Blend Sweater",
+    "description": "A warm and comfortable sweater made from an acrylic and wool blend.",
+    "price": 55.00,
+    "eco_friendly": false,
+    "image": "https://www.shutterstock.com/image-vector/missing-picture-page-website-design-600w-1552421075.jpg"
+  },
+  {
+    "id": 22,
+    "name": "Gold-Plated Earrings",
+    "description": "A pair of elegant gold-plated earrings.",
+    "price": 120.00,
+    "eco_friendly": false,
+    "image": "https://www.shutterstock.com/image-vector/missing-picture-page-website-design-600w-1552421075.jpg"
+  },
+  {
+    "id": 23,
+    "name": "Standard Printer Paper (500 sheets)",
+    "description": "A ream of 500 sheets of standard printer paper.",
+    "price": 15.00,
+    "eco_friendly": false,
+    "image": "https://www.shutterstock.com/image-vector/missing-picture-page-website-design-600w-1552421075.jpg"
+  },
+  {
+    "id": 24,
+    "name": "Hardwood Picture Frame",
+    "description": "A classic picture frame made from hardwood.",
+    "price": 35.00,
+    "eco_friendly": false,
+    "image": "https://www.shutterstock.com/image-vector/missing-picture-page-website-design-600w-1552421075.jpg"
+  },
+  {
+    "id": 25,
+    "name": "Linen Summer Dress",
+    "description": "A light and airy summer dress made from linen.",
+    "price": 110.00,
+    "eco_friendly": true,
+    "image": "https://www.shutterstock.com/image-vector/missing-picture-page-website-design-600w-1552421075.jpg"
+  },
+  {
+    "id": 26,
+    "name": "Glass Food Storage Containers (Set of 5)",
+    "description": "A set of five durable glass food storage containers.",
+    "price": 49.99,
+    "eco_friendly": true,
+    "image": "https://www.shutterstock.com/image-vector/missing-picture-page-website-design-600w-1552421075.jpg"
+  },
+  {
+    "id": 27,
+    "name": "Natural Rubber Flip Flops",
+    "description": "A comfortable and biodegradable pair of flip flops.",
+    "price": 35.00,
+    "eco_friendly": true,
+    "image": "https://www.shutterstock.com/image-vector/missing-picture-page-website-design-600w-1552421075.jpg"
+  }
+]

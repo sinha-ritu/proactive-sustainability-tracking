@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply font-roboto;
+}
+
+.skeleton-text {
+  background: linear-gradient(90deg, #E6FF00 25%, #002F29 50%, #E6FF00 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.2s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+/* .App {
+  text-align: center;
+} */
+
+/* .App-logo {
+  height: 40vmin;
+  pointer-events: none;
+} */
+
+/* @media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+} */
+
+.App-header {
+  background-color: #002F29;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-banner {
+  color: white;
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 3rem; /* Adjust size as needed */
+  font-weight: bold;
+}
+
+h1 {
+  @apply pt-12 text-4xl font-bold text-[#002F29] leading-tight mb-4;
+}
+
+h3 {
+  @apply text-xl font-semibold text-white leading-tight;
+}
+
+h5 {
+  @apply text-base font-semibold text-white leading-tight mt-8 mb-2;
+}
+
+.alert-success-tw {
+  background-color: #E6FF00;
+  color: #002F29;
+  font-weight: 500;
+}
+
+input.form-control,
+select.form-select {
+  border: none;
+  background-color: #F3EEE4;
+}
+
+.card-content {
+  background-color: #606060;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 0 4px 0 rgba(145, 158, 171, 0.4),
+0 16px 32px -8px rgba(145, 158, 171, 0.25);
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.App-footer {
+    padding: 3rem 2rem;
+    background-color: #606060;
+    margin: 0 auto;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.App-footer h3 { color: #002F29; margin-bottom: 1rem; }
+.App-footer ul { list-style: none; padding: 0; }
+.App-footer li { margin-bottom: 0.5rem; }
+.App-footer a { color: #007bff; text-decoration: none; }
+.App-footer a:hover { text-decoration: underline; }
